@@ -4,7 +4,7 @@
 
 Founding Full Stack Engineer at **Swikar Codes Pvt. Ltd.** I architect and ship production systems from database schema and backend APIs to frontend interfaces, cloud infrastructure, CI/CD, and AI automation.
 
-[ronishpaudel.com.np](https://ronishpaudel.com.np) · [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN_HANDLE) · [paudelronish@gmail.com](mailto:paudelronish@gmail.com)
+[ronishpaudel.com.np](https://ronishpaudel.com.np) · [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN_HANDLE) · [paudelronish@gmail.com](mailto:paudelronish@gmail.com) · [X](https://x.com/ronishpaudel)
 
 ---
 
